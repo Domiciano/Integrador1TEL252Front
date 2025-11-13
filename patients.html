@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de pacientes</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="./patients.css" rel="stylesheet">
+</head>
+<body>
+    <h1>Creación de paciente</h1>
+    <form class="patient-form">
+        <input placeholder="Nombre" class="form-control" id="nameInput"><br><br>
+        <input placeholder="Apellido" class="form-control" id="lastnameInput"><br><br>
+        <input placeholder="Cédula" class="form-control" id="nationalIdInput"><br><br>
+        <input placeholder="URL de Imagen" class="form-control" id="imageUrlInput"><br><br>
+        <button id="createPatientButton" class="btn btn-primary">Crear paciente</button>
+    </form>
+
+ 
+
+    <div id="patientsContainer"></div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="patients.js"></script>
+</body>
+</html>

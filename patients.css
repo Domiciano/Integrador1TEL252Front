@@ -1,0 +1,8 @@
+.patient-form{
+    width: 400px;
+    margin: 0 auto;
+    padding-bottom: 60px;
+    display: flex;
+    flex-direction: column;
+}
+
